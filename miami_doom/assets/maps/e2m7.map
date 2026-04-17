@@ -1,0 +1,27 @@
+# miami_doom map v1
+name Episode 2 Level 7
+episode 2
+level 7
+music e2track.ogg
+fog_color 6B3FA0
+fog_start 4.0
+fog_end 14.0
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+W..............................W
+W..P...........................W
+W..............................W
+W.....WWWWWWWWWWWWWWWWWW.......W
+W.....W..................W......W
+W.....W...E...E...E......W......W
+W.....W..................W......W
+W.....WWWWDWWWWWWWWWWWWWW......W
+W..............................W
+W....H..k......A.E.............W
+W..............................W
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+              W.............W
+              W.....E.......W
+              W......H......W
+              W.............W
+              W......X......W
+              WWWWWWWWWWWWWWW

@@ -1,0 +1,30 @@
+# miami_doom map v1
+name Little Havana - Warehouse District
+episode 1
+level 1
+music e1track.ogg
+fog_color 6B3FA0
+fog_start 5.0
+fog_end 16.0
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+W..............................W
+W..............................W
+W...E..........................W
+W..............................W
+W..........WWWWWW..............W
+W..........W....W..............W
+W..........W....WWWWWWWWWWWWWWW
+W..........W...........................W
+W..........W....H......................W
+W..P.......D....E......................W
+W..........W...........................W
+W..........WWWWWWWWWWWWWWWWWWWWWWWWWWW
+W..............................W
+W......H...E...A...............W
+W..............................W
+WWWWWWWWWWWWWDWWWWWWWWWWWWWWWWW
+          W.....W
+          W..H..W
+          W.....W
+          W..X..W
+          WWWWWWW

@@ -1,0 +1,8 @@
+/home/user/PDF-verkt-y/miami_doom/build/CMakeFiles/miami_doom.dir
+/home/user/PDF-verkt-y/miami_doom/build/CMakeFiles/copy_assets.dir
+/home/user/PDF-verkt-y/miami_doom/build/CMakeFiles/edit_cache.dir
+/home/user/PDF-verkt-y/miami_doom/build/CMakeFiles/rebuild_cache.dir
+/home/user/PDF-verkt-y/miami_doom/build/CMakeFiles/list_install_components.dir
+/home/user/PDF-verkt-y/miami_doom/build/CMakeFiles/install.dir
+/home/user/PDF-verkt-y/miami_doom/build/CMakeFiles/install/local.dir
+/home/user/PDF-verkt-y/miami_doom/build/CMakeFiles/install/strip.dir
